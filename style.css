@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(116, 73, 49)
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    color: whitesmoke;
+    font-style: sans-serif;
+    font-size: 20px;
+}
+
+.videos {
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .videos video {
+        width: 100%;
+        height: auto;
+        padding: 20px 10px;
+    }
+}
